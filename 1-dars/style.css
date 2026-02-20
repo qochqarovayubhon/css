@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#asslom{
+    color: gold;
+    background-color: rebeccapurple;
+}
+p{
+    background-color: forestgreen;
+    color: gold;
+}
+#asslom, h3, p{
+    font-size: 50px;
+}
+.ha{
+    border: 3px solid red;
+    width: 700px;
+    height: 180px;
+}
+h3{
+    background-color: white;
+    color: black;
+}

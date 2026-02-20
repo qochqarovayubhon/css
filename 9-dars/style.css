@@ -1,0 +1,31 @@
+/* 
+css unites
+
+o'lchov birliklari 
+
+o'zgaruchan > %, vh, vw, rem, em.
+o'zgarmas > px.
+*/
+
+.continer{
+    max-width: 1300px;
+    width: 100px;
+    margin: auto;
+}
+html{
+    font-size: 25px;
+}
+.box{
+    width: 1200px;
+    height: 300px;
+    border: 1px solid red;
+    padding: 5px;
+    color: red;
+    font-size: 2rem;
+}
+h1{
+    width: 4rem;
+    height: 5rem;
+    font-size: 1rem;
+    border: 0.25rem solid red;
+}

@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* 
+box model
+border
+border-raudius
+peding
+margin
+bacraund
+*/
+h1{
+    width: 400px;
+    height: 400px;
+    /* border-bottom: 1px solid red;
+    border-top: 5px solid red;
+    border-left: 2px dashed black;
+     */
+    border-width: 1px;
+    border-style: solid;
+    border-color: brown;
+    /* border-radius: 0px 4px 4px 5px;
+    border-top-left-radius: 8px ;
+    border-top-right-radius: 8px ; */
+    
+}
+.div1{
+    width: 520px;
+    height: 70px;
+    border: 2px solid red;
+}
+.div2{
+    width: 250px;
+    height: 70px;
+    border: 2px solid gold;
+    margin: 10px;
+}
+.div3{
+    width: 250px;
+    height: 50px;
+    border: 2px solid black;
+    margin-left: 200px;
+}
+.div11{
+    width: 50px;
+    height: 60px;
+    border: 1px solid black; 
+    margin: 5px;
+}
+.div22{
+    width: 50px;
+    height: 60px;
+    border: 1px solid black; 
+    margin-left:180px;
+    margin-top: 5px;
+}
+.div33{
+    width: 70px;
+    height: 30px;
+    border: 1px solid black; 
+    margin-top: 8px;
+    margin-left: 90px;
+}
+.div4{
+    width: 500px;
+    height: 200px;
+    border: 1px solid red;
+    margin: 30px;
+}
+.div44{
+    width: 400px;
+    height: 100px;
+    border: 1px solid red;
+    margin-left: 90px;
+    margin-top: 30px;
+}
+.div444{
+    width: 200px;
+    height: 50px;
+    border: 1px solid red;
+    margin-left: 190px;
+    margin-top: 30px;
+}

@@ -1,0 +1,14 @@
+@font-face {
+  font-family:"Lobster Two" ;
+  src: url(./font/Lobster_Two/LobsterTwo-Bold.ttf);
+}
+h1{
+font-family: Lobster Two;
+font-weight: 700;
+font-style: Bold;
+font-size: 116.18px;
+line-height: 116.18px;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: red;
+}

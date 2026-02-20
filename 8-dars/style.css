@@ -1,0 +1,46 @@
+/* 
+
+*/
+
+
+
+/* .box{
+    width: 100%;
+    height: 200px;
+    background: linear-gradient( red, white);
+}
+.box2{
+    width: 100%;
+    height: 200px;
+    background: linear-gradient( white, red);
+} */
+
+.box{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(rgb(244, 248, 9),rgb(248, 121, 17), yellow);
+}
+/* img{
+     width: 500px; 
+     filter: contrast(0.6); 
+     filter: hue-rotate(90deg);
+     filter: opacity(0.5);
+     filter: blur(1); 
+     filter: grayscale(0.3); 
+} */
+
+/* input{
+    background-color: blue;
+    border: none;
+      border: 1px solid green; 
+ outline-width: 2px;
+outline-color: red;
+outline: none;
+outline-offset: 5px;  
+} */
+.boxx{
+    background:radial-gradient(yellow,red,pink) ;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}

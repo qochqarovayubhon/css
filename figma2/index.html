@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>2 OY 8-DARS</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar cantenr">
+        <div class="navbar__bars">
+          <i class="fa-solid fa-magnifying-glass" onclick="modalAdd()"></i>
+        </div>
+        <div class="navbar__logo">
+          <img
+            height="30"
+            width="30"
+            class="navbar__logo--img"
+            src="./immg/Polygon 1.png"
+            alt=""
+          />
+          <h4 class="navbar__logo--title">food explorer</h4>
+        </div>
+        <div class="navbar__search">
+          <form action="">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              placeholder="Busque por pratos ou ingredientes"
+              class="navbar__search--input"
+            />
+          </form>
+        </div>
+        <div class="navbar__basket">
+          <button class="navbar__baasket--btn">Pedidos (0)</button>
+        </div>
+      </nav>
+
+      <form class="forms_search">
+        <input
+          type="text"
+          placeholder="Busque por pratos ou ingredientes"
+          class="navbar__search--input"
+        />
+      </form>
+    </header>
+
+    <div class="hero">
+      <div class="hero__card cantenr">
+        <h2 class="hero__card--title">Sabores inigualáveis</h2>
+        <p class="hero__card--text">
+          Sinta o cuidado do preparo com ingredientes selecionados
+        </p>
+        <img class="hero__card--img" src="./immg/Mask group.png" alt="" />
+      </div>
+    </div>
+
+    <script>
+      let formsSearch = document.querySelector(".forms_search");
+      function modalAdd() {
+        formsSearch.style.display = "block";
+      }
+    </script>
+        <div class="box container">
+      <div class="items1">
+        <img src="" alt="" class="items__img" />
+        <h2 class="items__title">Spaguetti Gambe ></h2>
+        <p class="items__text">Lorem ipsum dolor sit amet.</p>
+        <span class="items__price">R$79,97</span>
+        <div class="items__btn">
+          <div class="items__btn--count">
+            <button>-</button>
+            <p>01</p>
+            <button>+</button>
+          </div>
+          <button>incluir</button>
+        </div>
+      </div>
+
+      <div class="items1">
+        <img src="" alt="" class="items__img" />
+        <h2 class="items__title">Spaguetti Gambe ></h2>
+        <p class="items__text">Lorem ipsum dolor sit amet.</p>
+        <span class="items__price">R$79,97</span>
+        <div class="items__btn">
+          <div class="items__btn--count">
+            <button>-</button>
+            <p>01</p>
+            <button>+</button>
+          </div>
+          <button>incluir</button>
+        </div>
+      </div>
+      <div class="items1">
+        <img src="" alt="" class="items__img" />
+        <h2 class="items__title">Spaguetti Gambe ></h2>
+        <p class="items__text">Lorem ipsum dolor sit amet.</p>
+        <span class="items__price">R$79,97</span>
+        <div class="items__btn">
+          <div class="items__btn--count">
+            <button>-</button>
+            <p>01</p>
+            <button>+</button>
+          </div>
+          <button class="items__btn-button">incluir</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

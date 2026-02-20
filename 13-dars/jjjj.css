@@ -1,0 +1,87 @@
+
+
+.wwe-top{
+font-family: DM Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 23px;
+letter-spacing: 0%;
+color: #111414;
+position: relative;
+left: 370px;
+bottom: 200px;
+}
+.name{
+position: relative;
+left: 370px;
+bottom: 165px;
+color:#9F86D9 ;
+}
+del{
+  position: relative;
+left: 450px;
+bottom: 200px;
+}
+.ota-top-left-h1{
+  font-family: DM Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 40px;
+letter-spacing: -2%;
+text-transform: uppercase;
+color: #9F86D9;
+  margin-left: 100px;
+
+}
+img{
+  margin-left: 100px;
+}
+.card2 > img{
+  position: relative;
+  bottom: 50px;
+}
+.card3 > img{
+  position: relative;
+  bottom: 100px;
+}
+.card3 > p{
+  position: relative;
+  bottom: 300px;
+}
+.card3 > del{
+  position: relative;
+  bottom: 336px;
+}
+.weew{
+  position: relative;
+  left: 600px;
+  bottom: 1099px;
+}
+
+/* .ota{
+  display: flex;
+  width: 400px;
+  height: 600px;
+  border: 1px solid red;
+}
+img{
+  width: 150px;
+  height: 150px;
+  position: relative;
+  top: 200px;
+}
+.card1{
+  width: 300px;
+  height: 200px;
+  border: 1px solid ;
+  position: relative;
+  top: 100px;
+}
+.card1 > img{
+  position: relative;
+  bottom: ;
+} */

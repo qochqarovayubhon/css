@@ -1,0 +1,70 @@
+
+.soat{
+  width: 400px;
+  height: 400px;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+}   
+.s1{
+  position: relative;
+  left: 300px;
+  top: 50px;
+}
+.s3{
+  position: relative;
+  left: 350px;
+  top: 140px;
+}
+.s6{
+  position: relative;
+  left: 200px;
+  top: 220px;
+}
+.s9{
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+.s12{
+  position: relative;
+  left: 200px;
+  bottom: 200px;
+}
+.yuuy{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: gold;
+}
+.yu3{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  
+}
+.uy2{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: black;
+}
+@keyframes ayub {
+  0%{
+    transform: rotate(0deg);
+    
+  }
+  100%{
+    transform: rotate(360deg);
+    
+  }
+}
+.yuuy:hover ~ div{
+  animation-name: ayub;
+  animation-iteration-count: infinite;
+  animation-timing-function: calc();
+  animation-delay: 3;
+  animation-duration: 2;
+  an
+}

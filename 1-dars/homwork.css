@@ -1,0 +1,126 @@
+/*Selection*/
+h1{
+    background-color: blue;
+}
+h2{
+    background-color: darkslategray;
+}
+h3{
+    background-color: rgb(19, 216, 216);
+}
+h4{
+    background-color: rgb(199, 39, 186);
+}
+h5{
+    background-color: rgb(89, 173, 20);
+}
+h6{
+    background-color: rgb(161, 247, 247);
+}
+p{
+    color: lawngreen;
+}
+.li{
+    color: gold;
+}
+.ul{
+    color: aqua;
+}
+q{
+    color: teal;
+}
+td{
+    color: khaki;
+}
+dd{
+    color: navajowhite;
+}
+a{
+    color: lavender;
+}
+del{
+    color: beige;
+}
+u{
+    color: chartreuse;
+}
+mark{
+    color: honeydew;
+}
+sub{
+    color: palegoldenrod;
+}
+sup{
+    color: yellow;
+}
+i{
+    color: lawngreen;
+}
+b{
+    color: lawngreen;
+}   
+/* clss */
+.h1{
+    color: brown;
+}
+.h2{
+    color: yellowgreen;
+}
+.h3{
+    color: palegoldenrod;
+}
+.h4{
+    color: fuchsia;
+}
+.h5{
+    color: red;
+}
+.h6{
+    color: beige;
+}
+.p{
+    color: darkgoldenrod;
+}
+.li{
+    color: darkolivegreen;
+}
+.ul{
+    color: limegreen;
+}
+.q{
+    color: aqua;
+}
+.td{
+    color: mediumslateblue;    
+}
+.dd{
+    color: lawngreen;
+}
+.a{
+    color: snow;
+}
+.del{
+    color: saddlebrown;    
+}
+.u{
+    color: navy;
+}
+.mark{
+    color: violet;
+}
+.sub{
+color: #000;
+}
+.sup{
+color: hotpink;}
+.i{
+    color: lightyellow;
+}
+.b{
+    color: orange;
+}   
+/* id */
+#h1, #h2, #h3, #h4, #h5,  #h6, #sup, #sub, #p,
+#b, #q, #u, #del, #a, #mark, #i, #td, #dd, #li, #ul{
+    background-color: gold;
+}

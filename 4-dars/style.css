@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* .ota{
+    width: 100%;
+    height: 100vh;
+    border: 1px solid red;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvr15LmpXvrytKmapb9_Ax-ed1rbNx-Q3jSg&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+p{
+    color: white;
+}

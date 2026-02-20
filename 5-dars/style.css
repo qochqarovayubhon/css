@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ota1{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+}
+.ota2{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(66, 44, 44);
+}
+a{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(189, 124, 124);
+}
+.ota3{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(189, 124, 124);
+}
+.ota1:hover{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    transition: all 5s;
+}
+.ota2:active{
+    width: 500px;
+    background-color: gold;
+    transition: all 50s;
+}
+a:focus{
+    width: 500px;
+    background-color: gold;
+}
+.over{
+    width: 400px;
+    height: 200px;
+    overflow-y: scroll;
+    background-color: darkblue;
+}
+.over2{
+    width: 400px;
+    height: 200px;
+    overflow-y: hidden;
+    background-color: rgb(89, 89, 95);
+}
+.over3{
+    width: 400px;
+    height: 100px;
+    overflow: auto;
+    background-color: rgb(22, 22, 24);
+}
+.over__p--lorem{
+    width: 600px;
+}

@@ -1,0 +1,75 @@
+body{
+    background:#f0f0f0;
+}
+
+.button{
+    width: 600px;
+    margin: 40px;
+}
+
+.t{
+    padding: 10px 25px;
+    border-radius: 6px;
+    color: #fff;
+    margin: 6px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+.t i{
+    margin-right: 8px;
+}
+
+.yellow{
+    color: rgb(121, 78, 78);
+    background:rgb(243, 198, 35); 
+}
+.green{
+    color: rgb(68, 36, 36);
+    background:rgb(52, 184, 52);
+}
+.greenn{
+    background:rgb(52, 184, 52);
+}
+.blue{ 
+    background:rgb(30, 144, 255); 
+}
+.teal{ 
+    background:rgb(26, 188, 156); 
+}
+.orange{
+    background:rgb(255, 157, 0); 
+}
+.red{
+    background:rgb(217, 83, 79); 
+}
+.pink{ 
+    background:rgb(233, 30, 99); 
+}
+.sky{
+    color: black; 
+    background:rgb(91, 192, 222); 
+}
+.skyy{
+    /* color: black;  */
+    background:rgb(91, 192, 222); 
+}
+.purple{ 
+    background:rgb(155, 39, 176); 
+}
+#qora{
+    color: black;
+}
+h1{
+    font-size: 500px;
+    color: blue;
+}
+h2{
+    font-size: 500px;
+    color:red;
+}
+.h1{
+    font-size: 700px;
+    color:black;  
+}

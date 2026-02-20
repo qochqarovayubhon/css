@@ -1,0 +1,159 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.hom1 > h1{
+font-family: Montserrat;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FB5014;
+position: relative;
+left: 70px;
+top: 30px;
+text-align: center;
+}
+a{
+font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 5%;
+text-decoration: none;
+position: relative;
+top: 50px;
+left:170px ;
+}
+.hom1{
+  display: flex;
+  gap: 50px;
+  text-align: center;
+  /* border: 1px solid red; */
+}
+.hom1 > input{
+  width: 314px;
+  border-radius: 40px;
+  height: 38px;
+  margin-top: 40px;
+  margin-left: 270px;
+}
+.yong > h1{
+  font-family: Montserrat;
+font-weight: 7ш00;
+font-style: Bold;
+font-size: 123px;
+line-height: 100%;
+letter-spacing: 5%;
+margin-left: 50px;
+}
+.yong_h1-bol{
+  color: #17B4CC;
+}
+.kota{
+  position: relative;
+  bottom: 300px;
+  left: 400px;
+  z-index: 1;
+  height: 500px;
+
+}
+.kota2{
+  width: 100px;
+  height: 100px;
+  border: 1px solid black;
+  margin-left: 500px;
+  border-radius: 50px;
+    left: 100px;
+    position: relative;
+    bottom: 300px;
+    padding: 10px;
+  left: -90px;
+  z-index: 10;
+}
+.kata2 > img{
+  padding-bottom: 10px;
+}
+.kota3{
+  width: 100px;
+  height: 100px;
+  border: 1px solid black;
+  margin-left: 500px;
+  border-radius: 50px;
+    left: 100px;
+    position: relative;
+    padding: 10px;
+    left: -700px;
+    z-index: 10;
+  }
+.kota4{
+  width: 100px;
+  height: 100px;
+  border: 1px solid black;
+  border-radius: 50px;
+  right: 790px;
+  position: relative;
+  bottom: 150px;
+    padding: 10px;
+    z-index: 10;
+    
+  }
+  .rasm{
+    display: flex;
+  position: absolute;
+}
+.p-pe > .pnik{
+  font-family: Montserrat;
+  font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 5%;
+position: relative;
+left: 50px;
+}
+.yong{
+  position: relative;
+  top: 150px;
+}
+i{
+  position: relative;
+  top: 45px;
+  right: 90px;
+  font-size: 30px;
+}
+.btn{
+  color: white;
+  width: 324px;
+  height: 71px;
+  border-radius: 30px;
+position: relative;
+top: 200px;
+left: 30px;
+background-color: #FB5014;
+text-align: center;
+padding-top: 10px;
+cursor: pointer;
+}
+.btn > h1{
+  font-family: Montserrat;
+font-weight: 500;
+font-style: Medium;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 5%;
+}
+@media  {min width:600px;} {
+  .pnik{
+    color: white;
+    
+  }
+}
+.eng{
+  width: 1200px;
+  height: 700px;
+   margin-left: 100px;
+  }

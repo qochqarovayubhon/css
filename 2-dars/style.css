@@ -1,0 +1,34 @@
+/*
+Meros olish,
+o'zigahoslik,
+color, combinatus,
+*/
+/* o'ziga hoslik*/
+h1{
+color: beige;
+}
+.h1{
+    color: red;
+}
+#h1{
+    color: gold;
+}
+/* colors */
+h3{
+    color: rgb(34, 34, 23);
+}
+h3{
+    color: rgba( 56, 150, 248 1);
+}
+h3{
+    color: #000;
+}
+.ota > h1{
+    color: gold;
+}
+.ota ~ h1{
+    color: gold;
+}
+.ota + h1{
+    color: gold;
+}

@@ -1,0 +1,62 @@
+.kata{
+  width: 300px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  padding-top: 35px;
+  position: relative;
+  left: 500px;
+  top: 120px;
+box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+  background-color: rgb(247, 242, 242);
+}
+.kata-center{
+  color: blue;
+  position: relative;
+  bottom: 10px;
+}
+.kata-buton{
+  color: blue;
+  position: relative;
+  bottom: 35px;
+  left: 150px;
+}
+.kata-button {
+    width: 250px;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4be6e6, #a033ff, #ff33cc);
+    transition: 0.3s;
+}
+
+.kata-button {
+    opacity: 0.85;
+}
+.label{
+  color: rgb(0, 0, 0);
+  font-size: 13px;
+}
+.P{
+  position: relative;
+  left: 60px;
+}
+input{
+  width: 240px;
+  height: 25px;
+}
+h1{
+  position: relative;
+  left: 40px;
+}
+i{
+  position: relative;
+  bottom: 170px;
+  left: 250px;
+}

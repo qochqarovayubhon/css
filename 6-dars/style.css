@@ -1,0 +1,18 @@
+span{
+    background-color: red;
+    display: block;
+}
+div{
+    background-color: rgb(209, 194, 194);
+    display: inline;    
+}
+p{
+    text-align: justify;
+    text-align: left;
+    text-align-last: justify;
+}
+.div{
+    display: block;
+    width: 220px;
+    height: 54px;
+}
